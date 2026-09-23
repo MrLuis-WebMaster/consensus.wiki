@@ -1,0 +1,1 @@
+Logica de face api coger numeros matematicos y logica de la pagina tipo web3 gspcs
