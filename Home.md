@@ -8,7 +8,7 @@ Medellín, Antioquia, es el escenario piloto sintético de esta entrega. Los och
 
 ## Territorio
 
-El catálogo de escenarios de práctica contiene doce departamentos: Amazonas, Antioquia, Arauca, Atlántico, Bolívar, Boyacá, Caldas, Caquetá, Casanare, Cauca y Cesar y Chocó. El modelo no implica instalación de doce nodos de consenso ni cubrimiento de todos los municipios. En la siguiente entrega se proyecta priorizar cinco de esos doce: Antioquia, Cundinamarca, Valle del Cauca, Atlántico y Santander; la lista es una propuesta pendiente de aprobación del equipo y requiere ajustar el catálogo territorial antes de presentarla como compromiso.
+El catálogo de escenarios de práctica contiene doce departamentos: Amazonas, Antioquia, Arauca, Atlántico, Bolívar, Boyacá, Caldas, Cauca, Chocó, Cundinamarca, Santander y Valle del Cauca. El modelo no implica instalación de doce nodos de consenso ni cubrimiento de todos los municipios. En la siguiente entrega se proyecta priorizar cinco de esos doce: Antioquia, Cundinamarca, Valle del Cauca, Atlántico y Santander; la lista es una propuesta pendiente de aprobación del equipo.
 
 ## Arquitectura y firmas
 
